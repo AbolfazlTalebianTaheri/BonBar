@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{CA85B575-A06E-4084-BF02-88875B2D1DC9}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>BonBar</RootNamespace>
+    <AssemblyName>BonBar</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.7\lib\net48\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Telerik.WinControls, Version=2024.4.1113.462, Culture=neutral, PublicKeyToken=5bb2a467cbec794e" />
+    <Reference Include="Telerik.WinControls.UI, Version=2024.4.1113.462, Culture=neutral, PublicKeyToken=5bb2a467cbec794e, processorArchitecture=MSIL" />
+    <Reference Include="TelerikCommon, Version=2024.4.1113.462, Culture=neutral, PublicKeyToken=5bb2a467cbec794e" />
+    <Reference Include="UIAutomationClient" />
+    <Reference Include="UIAutomationProvider" />
+    <Reference Include="UIAutomationTypes" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Product\FrmAddProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Product\FrmAddProduct.Designer.cs">
+      <DependentUpon>FrmAddProduct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Product\FrmAddProductsForUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Product\FrmAddProductsForUser.Designer.cs">
+      <DependentUpon>FrmAddProductsForUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Seting\FrmHelpFare.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seting\FrmHelpFare.Designer.cs">
+      <DependentUpon>FrmHelpFare.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Seting\FrmLoding.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seting\FrmLoding.Designer.cs">
+      <DependentUpon>FrmLoding.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmLoginAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmLoginAdmin.Designer.cs">
+      <DependentUpon>FrmLoginAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User\FrmLoginUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User\FrmLoginUser.Designer.cs">
+      <DependentUpon>FrmLoginUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmAdmin.Designer.cs">
+      <DependentUpon>FrmAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Product\FrmManagmentFare.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Product\FrmManagmentFare.Designer.cs">
+      <DependentUpon>FrmManagmentFare.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User\FrmMangeUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User\FrmMangeUser.Designer.cs">
+      <DependentUpon>FrmMangeUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Seting\FrmMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seting\FrmMenu.Designer.cs">
+      <DependentUpon>FrmMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Product\FrmProductInvoice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Product\FrmProductInvoice.Designer.cs">
+      <DependentUpon>FrmProductInvoice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Seting\FrmSettings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seting\FrmSettings.Designer.cs">
+      <DependentUpon>FrmSettings.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Product\FrmAddProduct.resx">
+      <DependentUpon>FrmAddProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Product\FrmAddProductsForUser.resx">
+      <DependentUpon>FrmAddProductsForUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seting\FrmHelpFare.resx">
+      <DependentUpon>FrmHelpFare.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seting\FrmLoding.resx">
+      <DependentUpon>FrmLoding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmLoginAdmin.resx">
+      <DependentUpon>FrmLoginAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User\FrmLoginUser.resx">
+      <DependentUpon>FrmLoginUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmAdmin.resx">
+      <DependentUpon>FrmAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Product\FrmManagmentFare.resx">
+      <DependentUpon>FrmManagmentFare.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User\FrmMangeUser.resx">
+      <DependentUpon>FrmMangeUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seting\FrmMenu.resx">
+      <DependentUpon>FrmMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Product\FrmProductInvoice.resx">
+      <DependentUpon>FrmProductInvoice.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seting\FrmSettings.resx">
+      <DependentUpon>FrmSettings.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BacgerandProgectLogin.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CloseImage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SercheIcone.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add_User.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BackgerandFrmShowProducts.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BonBar.Domain\BonBar.Domain.csproj">
+      <Project>{93712197-b475-4669-afa5-892f51541b6c}</Project>
+      <Name>BonBar.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BonBar.Service\BonBar.Service.csproj">
+      <Project>{2f59e2e0-8eb1-4491-9684-744d1c236599}</Project>
+      <Name>BonBar.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BonBar.Shared\BonBar.Shared.csproj">
+      <Project>{850dc81e-26d5-4afa-8488-d540a082155e}</Project>
+      <Name>BonBar.Shared</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HeloImage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Setting.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\User.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Exit.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

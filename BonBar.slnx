@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BonBar.DataAccessLayer/BonBar.DataAccessLayer.csproj" Id="d2e79ac3-7fae-40ee-a6a4-27f1fd5d6e9f" />
+  <Project Path="BonBar.Domain/BonBar.Domain.csproj" Id="93712197-b475-4669-afa5-892f51541b6c" />
+  <Project Path="BonBar.Service/BonBar.Service.csproj" Id="2f59e2e0-8eb1-4491-9684-744d1c236599" />
+  <Project Path="BonBar.Shared/BonBar.Shared.csproj" Id="850dc81e-26d5-4afa-8488-d540a082155e" />
+  <Project Path="BonBar/BonBar.csproj" Id="ca85b575-a06e-4084-bf02-88875b2d1dc9" />
+</Solution>
